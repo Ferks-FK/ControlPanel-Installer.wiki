@@ -7,4 +7,4 @@
 - That said, run the script and install this panel faster :D
 
 ***
-[Getting Started]()
+[Getting Started](https://github.com/Ferks-FK/ControlPanel-Installer/wiki/Getting-Started#getting-started)
